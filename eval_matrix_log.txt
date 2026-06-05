@@ -1,0 +1,88 @@
+======================================================================
+Smart Cabinet Model Evaluation Matrix
+======================================================================
+[MultiModelSegmentor] Loaded modelA (exp_smartcabinet_full_yolo11s_score70 - 最高质量) on mps
+[MultiModelSegmentor] Loaded modelB (exp_smartcabinet_full - 均衡质量) on mps
+[MultiModelSegmentor] Loaded modelCC (yolo11s_sam3 - SAM 增强训练) on mps
+[MultiModelSegmentor] Loaded modelDD (yolo11s_sam3_720only - 专为 720p 优化) on mps
+[MultiModelSegmentor] Loaded modelEE (exp_yolo11n_smartcabinet_full - 超轻量高速) on mps
+
+[Eval] Video: V1 -> Test_Videos/SW0031426050600032727617/SW0031426050600032727617_0.mp4
+  -> Evaluating modelA ... DPF=1.18 Conf=0.641 Mask=0.781 FPS=30.0
+  -> Evaluating modelB ... DPF=1.13 Conf=0.659 Mask=0.842 FPS=38.4
+  -> Evaluating modelCC ... DPF=0.76 Conf=0.754 Mask=0.883 FPS=42.0
+  -> Evaluating modelDD ... DPF=0.69 Conf=0.696 Mask=0.818 FPS=43.0
+  -> Evaluating modelEE ... DPF=1.35 Conf=0.584 Mask=0.789 FPS=35.0
+
+[Eval] Video: V2 -> Test_Videos/SW0031426050603453550638/SW0031426050603453550638_0.mp4
+  -> Evaluating modelA ... DPF=0.72 Conf=0.649 Mask=0.597 FPS=42.1
+  -> Evaluating modelB ... DPF=0.87 Conf=0.628 Mask=0.603 FPS=40.6
+  -> Evaluating modelCC ... DPF=0.32 Conf=0.678 Mask=0.631 FPS=48.2
+  -> Evaluating modelDD ... DPF=0.24 Conf=0.539 Mask=0.608 FPS=49.3
+  -> Evaluating modelEE ... DPF=1.30 Conf=0.581 Mask=0.661 FPS=38.2
+
+[Eval] Video: V3 -> Test_Videos/SW0031426050610090502581/SW0031426050610090502581_0.mp4
+  -> Evaluating modelA ... DPF=0.71 Conf=0.548 Mask=0.691 FPS=41.6
+  -> Evaluating modelB ... DPF=0.56 Conf=0.642 Mask=0.711 FPS=44.7
+  -> Evaluating modelCC ... DPF=0.55 Conf=0.554 Mask=0.752 FPS=44.5
+  -> Evaluating modelDD ... DPF=0.43 Conf=0.515 Mask=0.698 FPS=47.2
+  -> Evaluating modelEE ... DPF=0.76 Conf=0.520 Mask=0.744 FPS=46.7
+
+[Eval] Video: V4 -> Test_Videos/SW0031426050614530413686/SW0031426050614530413686_0.mp4
+  -> Evaluating modelA ... DPF=1.32 Conf=0.597 Mask=0.734 FPS=36.4
+  -> Evaluating modelB ... DPF=1.44 Conf=0.616 Mask=0.743 FPS=36.0
+  -> Evaluating modelCC ... DPF=0.45 Conf=0.560 Mask=0.651 FPS=46.6
+  -> Evaluating modelDD ... DPF=0.42 Conf=0.580 Mask=0.591 FPS=46.8
+  -> Evaluating modelEE ... DPF=1.39 Conf=0.536 Mask=0.718 FPS=39.2
+
+[Eval] Video: V5 -> Test_Videos/SW0031426050616362271445/SW0031426050616362271445_0.mp4
+  -> Evaluating modelA ... DPF=0.82 Conf=0.681 Mask=0.615 FPS=41.2
+  -> Evaluating modelB ... DPF=0.95 Conf=0.673 Mask=0.633 FPS=39.9
+  -> Evaluating modelCC ... DPF=0.86 Conf=0.622 Mask=0.658 FPS=41.3
+  -> Evaluating modelDD ... DPF=0.71 Conf=0.619 Mask=0.608 FPS=42.9
+  -> Evaluating modelEE ... DPF=0.76 Conf=0.614 Mask=0.652 FPS=47.5
+
+[Report] JSON saved: output_eval_matrix/eval_report.json
+[CSV] Score matrix saved: output_eval_matrix/eval_matrix_score.csv
+[CSV] DPF matrix saved: output_eval_matrix/eval_matrix_dpf.csv
+[CSV] MaskIoU matrix saved: output_eval_matrix/eval_matrix_mask.csv
+[CSV] FPS matrix saved: output_eval_matrix/eval_matrix_fps.csv
+[CSV] Ranking saved: output_eval_matrix/eval_ranking.csv
+
+==========================================================================================
+                     模型 × 视频 综合评分矩阵 (0-100)
+==========================================================================================
+Model              V1         V2         V3         V4         V5        AVG
+------------------------------------------------------------------------------------------
+modelA           56.5       41.3       38.7       63.9       47.3       49.6
+modelB           67.5       44.8       42.8       70.3       51.6       55.4
+modelCC          63.9       34.2       38.5       31.6       47.5       43.1
+modelDD          55.2       22.4       31.3       29.0       40.1       35.6
+modelEE          66.0       60.4       47.0       65.2       48.8       57.5
+==========================================================================================
+
+====================================================================================================
+                              模型综合排名
+====================================================================================================
+Rank   Model         Score      DPF    MaskIoU      FPS Description
+----------------------------------------------------------------------------------------------------
+1      modelEE        57.5    1.112     0.7129     41.3 exp_yolo11n_smartcabinet_full - 超轻量高速
+2      modelB         55.4    0.990     0.7064     39.9 exp_smartcabinet_full - 均衡质量
+3      modelA         49.5    0.950     0.6836     38.3 exp_smartcabinet_full_yolo11s_score70 - 最高质量
+4      modelCC        43.1    0.586     0.7152     44.5 yolo11s_sam3 - SAM 增强训练
+5      modelDD        35.6    0.501     0.6646     45.8 yolo11s_sam3_720only - 专为 720p 优化
+====================================================================================================
+
+[Vis] Generating visualization videos...
+  V1: best model = modelB
+[Vis] Saved: output_eval_matrix/vis_V1_modelB.mp4
+  V2: best model = modelEE
+[Vis] Saved: output_eval_matrix/vis_V2_modelEE.mp4
+  V3: best model = modelEE
+[Vis] Saved: output_eval_matrix/vis_V3_modelEE.mp4
+  V4: best model = modelB
+[Vis] Saved: output_eval_matrix/vis_V4_modelB.mp4
+  V5: best model = modelB
+[Vis] Saved: output_eval_matrix/vis_V5_modelB.mp4
+
+[Done] All outputs in: output_eval_matrix

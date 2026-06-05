@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Model weights (binary)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.engine
+*.tflite
+*.mlmodel
+
+# Media / outputs (binary)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.npz
+*.npy
+
+# Output directories
+DCIM/
+Origin_Weights/
+Test_Videos/
+output_*/
+sam_with_det/
+weights/
+
+# Nested git repo (third-party)
+yolov7_repo/
+
+# Logs (optional, keep if small)
+# *.txt
+# *.log

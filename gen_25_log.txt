@@ -1,0 +1,104 @@
+======================================================================
+Generating 5×5 = 25 Visualization Videos
+======================================================================
+
+[Rankings per Video]
+  V1: 🥇modelB(67.5) 🥈modelEE(66.0) 🥉modelCC(63.9) 4️⃣modelA(56.5) 5️⃣modelDD(55.2) 
+  V2: 🥇modelEE(60.4) 🥈modelB(44.8) 🥉modelA(41.3) 4️⃣modelCC(34.2) 5️⃣modelDD(22.4) 
+  V3: 🥇modelEE(47.0) 🥈modelB(42.8) 🥉modelA(38.7) 4️⃣modelCC(38.5) 5️⃣modelDD(31.3) 
+  V4: 🥇modelB(70.3) 🥈modelEE(65.2) 🥉modelA(63.9) 4️⃣modelCC(31.6) 5️⃣modelDD(29.0) 
+  V5: 🥇modelB(51.6) 🥈modelEE(48.8) 🥉modelCC(47.5) 4️⃣modelA(47.3) 5️⃣modelDD(40.1) 
+
+[Loading models...]
+[MultiModelSegmentor] Loaded modelA (exp_smartcabinet_full_yolo11s_score70 - 最高质量) on mps
+[MultiModelSegmentor] Loaded modelB (exp_smartcabinet_full - 均衡质量) on mps
+[MultiModelSegmentor] Loaded modelCC (yolo11s_sam3 - SAM 增强训练) on mps
+[MultiModelSegmentor] Loaded modelDD (yolo11s_sam3_720only - 专为 720p 优化) on mps
+[MultiModelSegmentor] Loaded modelEE (exp_yolo11n_smartcabinet_full - 超轻量高速) on mps
+
+[Rendering videos...]
+
+>>> Processing V1: Test_Videos/SW0031426050600032727617/SW0031426050600032727617_0.mp4
+  [Writer] vis_V1_modelB_rank1🥇.mp4
+  [Writer] vis_V1_modelEE_rank2🥈.mp4
+  [Writer] vis_V1_modelCC_rank3🥉.mp4
+  [Writer] vis_V1_modelA_rank44️⃣.mp4
+  [Writer] vis_V1_modelDD_rank55️⃣.mp4
+  V1: 100/124 frames...
+[Done] V1: 124 frames -> 5 videos
+
+>>> Processing V2: Test_Videos/SW0031426050603453550638/SW0031426050603453550638_0.mp4
+  [Writer] vis_V2_modelEE_rank1🥇.mp4
+  [Writer] vis_V2_modelB_rank2🥈.mp4
+  [Writer] vis_V2_modelA_rank3🥉.mp4
+  [Writer] vis_V2_modelCC_rank44️⃣.mp4
+  [Writer] vis_V2_modelDD_rank55️⃣.mp4
+  V2: 100/214 frames...
+  V2: 200/214 frames...
+[Done] V2: 214 frames -> 5 videos
+
+>>> Processing V3: Test_Videos/SW0031426050610090502581/SW0031426050610090502581_0.mp4
+  [Writer] vis_V3_modelEE_rank1🥇.mp4
+  [Writer] vis_V3_modelB_rank2🥈.mp4
+  [Writer] vis_V3_modelA_rank3🥉.mp4
+  [Writer] vis_V3_modelCC_rank44️⃣.mp4
+  [Writer] vis_V3_modelDD_rank55️⃣.mp4
+[Done] V3: 62 frames -> 5 videos
+
+>>> Processing V4: Test_Videos/SW0031426050614530413686/SW0031426050614530413686_0.mp4
+  [Writer] vis_V4_modelB_rank1🥇.mp4
+  [Writer] vis_V4_modelEE_rank2🥈.mp4
+  [Writer] vis_V4_modelA_rank3🥉.mp4
+  [Writer] vis_V4_modelCC_rank44️⃣.mp4
+  [Writer] vis_V4_modelDD_rank55️⃣.mp4
+  V4: 100/747 frames...
+  V4: 200/747 frames...
+  V4: 300/747 frames...
+  V4: 400/747 frames...
+  V4: 500/747 frames...
+  V4: 600/747 frames...
+  V4: 700/747 frames...
+[Done] V4: 747 frames -> 5 videos
+
+>>> Processing V5: Test_Videos/SW0031426050616362271445/SW0031426050616362271445_0.mp4
+  [Writer] vis_V5_modelB_rank1🥇.mp4
+  [Writer] vis_V5_modelEE_rank2🥈.mp4
+  [Writer] vis_V5_modelCC_rank3🥉.mp4
+  [Writer] vis_V5_modelA_rank44️⃣.mp4
+  [Writer] vis_V5_modelDD_rank55️⃣.mp4
+  V5: 100/481 frames...
+  V5: 200/481 frames...
+  V5: 300/481 frames...
+  V5: 400/481 frames...
+[Done] V5: 481 frames -> 5 videos
+
+======================================================================
+All 25 videos saved to: output_25_videos
+======================================================================
+
+Total files: 25
+  vis_V1_modelA_rank44️⃣.mp4                            6.5 MB
+  vis_V1_modelB_rank1🥇.mp4                              6.4 MB
+  vis_V1_modelCC_rank3🥉.mp4                             6.4 MB
+  vis_V1_modelDD_rank55️⃣.mp4                           6.5 MB
+  vis_V1_modelEE_rank2🥈.mp4                             6.5 MB
+  vis_V2_modelA_rank3🥉.mp4                             12.0 MB
+  vis_V2_modelB_rank2🥈.mp4                             12.0 MB
+  vis_V2_modelCC_rank44️⃣.mp4                          11.6 MB
+  vis_V2_modelDD_rank55️⃣.mp4                          11.6 MB
+  vis_V2_modelEE_rank1🥇.mp4                            12.2 MB
+  vis_V3_modelA_rank3🥉.mp4                              2.9 MB
+  vis_V3_modelB_rank2🥈.mp4                              2.9 MB
+  vis_V3_modelCC_rank44️⃣.mp4                           2.9 MB
+  vis_V3_modelDD_rank55️⃣.mp4                           2.9 MB
+  vis_V3_modelEE_rank1🥇.mp4                             2.9 MB
+  vis_V4_modelA_rank3🥉.mp4                             36.1 MB
+  vis_V4_modelB_rank1🥇.mp4                             36.3 MB
+  vis_V4_modelCC_rank44️⃣.mp4                          35.6 MB
+  vis_V4_modelDD_rank55️⃣.mp4                          36.9 MB
+  vis_V4_modelEE_rank2🥈.mp4                            36.4 MB
+  vis_V5_modelA_rank44️⃣.mp4                           20.5 MB
+  vis_V5_modelB_rank1🥇.mp4                             20.7 MB
+  vis_V5_modelCC_rank3🥉.mp4                            21.0 MB
+  vis_V5_modelDD_rank55️⃣.mp4                          21.2 MB
+  vis_V5_modelEE_rank2🥈.mp4                            20.5 MB

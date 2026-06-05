@@ -1,0 +1,958 @@
+======================================================================
+DCIM Top 10 Orders Processing
+======================================================================
+[MultiModelSegmentor] Loaded modelA (exp_smartcabinet_full_yolo11s_score70 - 最高质量) on mps
+[MultiModelSegmentor] Loaded modelB (exp_smartcabinet_full - 均衡质量) on mps
+[MultiModelSegmentor] Loaded modelEE (exp_yolo11n_smartcabinet_full - 超轻量高速) on mps
+
+[1/10] Order: SW0031426050718140037016 (total 1988 frames)
+  -> top + modelA ... DPF=0.47 Peak=3@413
+  -> top + modelB ... DPF=0.88 Peak=3@366
+  -> top + modelEE ... DPF=1.17 Peak=5@260
+  -> bot + modelA ... DPF=0.69 Peak=4@513
+  -> bot + modelB ... DPF=0.76 Peak=3@503
+  -> bot + modelEE ... DPF=0.58 Peak=3@504
+
+[2/10] Order: SW0031426050702212750423 (total 1650 frames)
+  -> top + modelA ... DPF=0.91 Peak=2@762
+  -> top + modelB ... DPF=0.99 Peak=3@768
+  -> top + modelEE ... DPF=1.05 Peak=4@13
+  -> bot + modelA ... DPF=1.23 Peak=3@774
+  -> bot + modelB ... DPF=1.13 Peak=3@167
+  -> bot + modelEE ... DPF=1.07 Peak=3@771
+
+[3/10] Order: SW0031426050614530413686 (total 1486 frames)
+  -> top + modelA ... DPF=1.32 Peak=4@309
+  -> top + modelB ... DPF=1.44 Peak=4@308
+  -> top + modelEE ... DPF=1.39 Peak=4@309
+  -> bot + modelA ... DPF=0.60 Peak=3@650
+  -> bot + modelB ... DPF=0.47 Peak=2@650
+  -> bot + modelEE ... DPF=0.55 Peak=2@698
+
+[4/10] Order: SW0031426050722515882041 (total 1463 frames)
+  -> top + modelA ... DPF=0.77 Peak=3@111
+  -> top + modelB ... DPF=0.82 Peak=3@617
+  -> top + modelEE ... DPF=0.69 Peak=4@311
+  -> bot + modelA ... DPF=1.02 Peak=3@653
+  -> bot + modelB ... DPF=1.11 Peak=3@216
+  -> bot + modelEE ... DPF=0.82 Peak=3@165
+
+[5/10] Order: SW0031426050623321301403 (total 1324 frames)
+  -> top + modelA ... DPF=0.91 Peak=4@117
+  -> top + modelB ... DPF=0.82 Peak=4@85
+  -> top + modelEE ... DPF=0.73 Peak=4@5
+  -> bot + modelA ... DPF=0.77 Peak=4@82
+  -> bot + modelB ... DPF=0.69 Peak=4@73
+  -> bot + modelEE ... DPF=0.76 Peak=3@81
+
+[6/10] Order: SW0031426050723180514834 (total 1189 frames)
+  -> top + modelA ... DPF=0.85 Peak=2@429
+  -> top + modelB ... DPF=0.85 Peak=3@470
+  -> top + modelEE ... DPF=0.77 Peak=3@167
+  -> bot + modelA ... WARNING ⚠️ NMS time limit 2.050s exceeded
+DPF=0.57 Peak=2@161
+  -> bot + modelB ... DPF=0.62 Peak=2@529
+  -> bot + modelEE ... WARNING ⚠️ NMS time limit 2.050s exceeded
+DPF=0.57 Peak=2@61
+
+[7/10] Order: SW0031426050716272287725 (total 1178 frames)
+  -> top + modelA ... DPF=0.67 Peak=2@457
+  -> top + modelB ... DPF=0.78 Peak=2@460
+  -> top + modelEE ... DPF=0.68 Peak=3@461
+  -> bot + modelA ... DPF=0.47 Peak=2@420
+  -> bot + modelB ... DPF=0.59 Peak=3@421
+  -> bot + modelEE ... DPF=1.19 Peak=3@45
+
+[8/10] Order: SW0031426050800183483477 (total 1091 frames)
+  -> top + modelA ... DPF=2.52 Peak=6@356
+  -> top + modelB ... DPF=2.66 Peak=7@362
+  -> top + modelEE ... DPF=2.92 Peak=6@536
+  -> bot + modelA ... WARNING ⚠️ NMS time limit 2.050s exceeded
+WARNING ⚠️ NMS time limit 2.050s exceeded
+WARNING ⚠️ NMS time limit 2.050s exceeded
+WARNING ⚠️ NMS time limit 2.050s exceeded
+DPF=2.52 Peak=5@524
+  -> bot + modelB ... DPF=2.68 Peak=5@523
+  -> bot + modelEE ... WARNING ⚠️ NMS time limit 2.050s exceeded
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d5880>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d5880>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d5880>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Internal Error (00000001:Internal Error)
+	<AGXG13XFamilyCommandBuffer: 0x7335d4000>
+    label = <none> 
+    device = <AGXG13XDevice: 0x103c5a620>
+        name = Apple M1 Pro 
+    commandQueue = <AGXG13XFamilyCommandQueue: 0x103c5b510>
+        label = <none> 
+        device = <AGXG13XDevice: 0x103c5a620>
+            name = Apple M1 Pro 
+    retainedReferences = 1
